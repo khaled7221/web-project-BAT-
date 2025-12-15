@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Khaled</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <span class="logo-icon">&lt;K/&gt;</span>
+            <span class="logo-text-side" data-i18n="logo_sub">ENGINEERING</span>
+        </div>
+        
+        <div class="lang-switch">
+            <button class="lang-btn" onclick="changeLanguage('en')">EN</button>
+            <button class="lang-btn" onclick="changeLanguage('tr')">TR</button>
+            <button class="lang-btn" onclick="changeLanguage('ar')">AR</button>
+        </div>
+    </header>
+
+    <nav>
+        <a href="index.html"><i class="fas fa-home"></i> <span data-i18n="nav_home">Home</span></a>
+        <a href="about.html"><i class="fas fa-user"></i> <span data-i18n="nav_about">About</span></a>
+        <a href="skills.html"><i class="fas fa-code"></i> <span data-i18n="nav_skills">Skills</span></a>
+        <a href="services.html"><i class="fas fa-briefcase"></i> <span data-i18n="nav_services">Services</span></a>
+        <a href="contact.html"><i class="fas fa-envelope"></i> <span data-i18n="nav_contact">Contact</span></a>
+    </nav>
+
+    <div class="container">
+        <h2><i class="fas fa-address-card"></i> <span data-i18n="about_head">Who Am I?</span></h2>
+        
+        <p><i class="fas fa-info-circle"></i> <span data-i18n="about_text">I am a dedicated Computer Engineering student based in Turkey.</span></p>
+        
+        <p><i class="fas fa-lightbulb"></i> <span data-i18n="about_sub">Beyond my studies, I am passionate about digital media.</span></p>
+
+        <hr style="margin: 30px 0; border: 0; border-top: 1px solid #ddd;">
+
+        <h3><i class="fas fa-graduation-cap"></i> <span data-i18n="edu_title">My Education</span></h3>
+        
+        <ul style="list-style: none; padding: 0;">
+            <li>
+                <i class="fas fa-university"></i> 
+                <strong><span data-i18n="edu_degree">Bachelor of Computer Engineering</span></strong>
+            </li>
+            <li>
+                <i class="fas fa-user-graduate"></i> 
+                <span data-i18n="edu_status">Undergraduate Student (Current)</span>
+            </li>
+        </ul>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Khaled. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

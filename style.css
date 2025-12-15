@@ -1,0 +1,215 @@
+/* style.css - Animated & Graphical Version */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    /* خلفية متحركة */
+    background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* حركة الخلفية */
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Header */
+header {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 1.5rem 0;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    backdrop-filter: blur(5px);
+}
+
+.logo-container {
+    display: inline-flex;
+    align-items: center;
+    margin-bottom: 10px;
+    animation: float 3s ease-in-out infinite; /* حركة طفو للوجو */
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+.logo-icon {
+    font-family: 'Courier New', monospace;
+    font-size: 2.2rem;
+    font-weight: 900;
+    color: #0062E6;
+    margin-right: 10px;
+    text-shadow: 2px 2px 0px rgba(0,0,0,0.1);
+}
+
+.logo-text-side {
+    font-size: 1.2rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #333;
+}
+
+/* Navigation */
+nav {
+    background: #fff;
+    text-align: center;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+nav a {
+    color: #555;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 0 5px;
+    font-weight: 600;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px; /* مسافة بين الأيقونة والنص */
+}
+
+nav a:hover {
+    background: #0062E6;
+    color: #fff;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 98, 230, 0.3);
+}
+
+/* Main Container Animation */
+.container {
+    width: 85%;
+    max-width: 1000px;
+    margin: 40px auto;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    min-height: 400px;
+    /* حركة ظهور المحتوى */
+    animation: fadeInUp 1s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+h1, h2, h3 {
+    color: #0062E6;
+    position: relative;
+}
+
+/* أيقونات داخل النصوص */
+i {
+    margin-right: 8px;
+}
+
+/* Skills List Animation */
+ul li {
+    background: #f8f9fa;
+    margin: 15px 0;
+    padding: 15px 20px;
+    border-left: 5px solid #0062E6;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    font-size: 1.05rem;
+}
+
+ul li:hover {
+    transform: translateX(10px);
+    background: #fff;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+ul li i {
+    color: #0062E6;
+    font-size: 1.5rem;
+    margin-right: 15px;
+}
+
+/* Language Buttons */
+.lang-switch {
+    margin-top: 15px;
+}
+
+.lang-btn {
+    background: #fff;
+    border: 2px solid #0062E6;
+    color: #0062E6;
+    padding: 5px 15px;
+    margin: 0 3px;
+    cursor: pointer;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.lang-btn:hover {
+    background: #0062E6;
+    color: #fff;
+}
+
+/* Forms */
+input, textarea {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0 25px 0;
+    border: 2px solid #eee;
+    border-radius: 10px;
+    transition: 0.3s;
+    background: #fafafa;
+}
+
+input:focus, textarea:focus {
+    border-color: #0062E6;
+    background: #fff;
+    outline: none;
+}
+
+button[type="submit"] {
+    background: linear-gradient(90deg, #0062E6, #33AEFF);
+    color: white;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(0, 98, 230, 0.4);
+    transition: transform 0.2s;
+}
+
+button[type="submit"]:hover {
+    transform: scale(1.05);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #fff;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
